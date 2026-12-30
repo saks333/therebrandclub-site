@@ -548,6 +548,7 @@ header nav .c-mnav-menu{padding:6px !important}
 @media (min-height:1500px){.c-sec{min-height:0 !important}}
 
 /* ===== static version: no drop-downs ===== */
+@media (max-width: 720px){html,body{overflow-x:clip !important;overflow-y:visible !important}}
 .c-toggle{display:none !important}
 .c-pkg-list{display:flex !important}
 .c-inc .c-inc-grid{display:grid !important}
@@ -559,11 +560,11 @@ header nav .c-mnav-menu{padding:6px !important}
 @media (max-width: 720px){.c-sec{min-height:0 !important}.c-faq-q{font-size:14px}.c-faq-a{font-size:13px}}
 /* ===== iPhone: one section per screen, gentle snap between sections ===== */
 @media (max-width: 720px){
-html{scroll-snap-type:y proximity;scroll-padding-top:var(--mhdr,61px)}
-.c-sec{min-height:calc(100svh - var(--mhdr,61px)) !important;scroll-snap-align:start;scroll-snap-stop:normal}
+html{scroll-padding-top:var(--mhdr,61px)}
+.c-sec{min-height:calc(100svh - var(--mhdr,61px)) !important}
 #top{min-height:calc(100svh - var(--mhdr,61px) - 46px) !important}
-#join{min-height:0 !important;scroll-snap-align:end}
-footer{scroll-snap-align:end}
+#join{min-height:0 !important}
+
 /* packages: all three on one screen */
 #packages .p-in{zoom:1 !important;padding:18px 14px 18px !important;width:100%;box-sizing:border-box}
 #packages .p-eyebrow{margin-bottom:8px !important;font-size:11px !important}
