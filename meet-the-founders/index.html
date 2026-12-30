@@ -1,0 +1,265 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Meet the founders — The Rebrand Club</title>
+<meta name="claude:search" content="A preview of The Rebrand Club founders page, where visitors tap a founder photo to read her story, followed by why the club started.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Archivo:ital,wdth,wght@0,62..125,100..900;1,62..125,100..900&amp;display=swap" rel="stylesheet">
+<style>
+body{margin:0;background:#FFFFFF}
+a{color:inherit}a:hover{opacity:.8}
+html{scroll-behavior:smooth}
+:root{--nav-h:72px}
+.f-sec{position:relative;box-sizing:border-box;min-height:calc(min(var(--screen,100svh),900px) - var(--nav-h));display:flex;flex-direction:column;justify-content:center;scroll-margin-top:var(--nav-h)}
+.f-sec > .f-wrap{width:100%;box-sizing:border-box}
+.f-arrow{position:absolute;left:50%;bottom:24px;transform:translateX(-50%);width:44px;height:44px;border:2px solid currentColor;border-radius:999px;display:flex;align-items:center;justify-content:center;text-decoration:none;color:inherit;opacity:.85;transition:transform .2s}
+.f-arrow:hover{transform:translate(-50%,3px)}
+@media (max-width: 720px){
+:root{--nav-h:56px}
+.f-arrow{width:38px;height:38px;bottom:16px}
+.f-nav-link{display:none}
+.f-nav{padding:10px 14px !important}
+.f-nav-cta{padding:8px 14px !important;min-height:40px !important;font-size:11px !important}
+.f-wrap{padding:32px 18px 72px !important}
+.f-h1{font-size:6vw !important}
+.f-h2{font-size:clamp(24px, 7vw, 30px) !important}.f-panel-name{font-size:24px !important}
+.f-intro{font-size:16px !important}
+.f-pair{gap:10px !important}.f-pick{padding:8px !important;border-radius:16px !important}.f-pick-name{font-size:16px !important}.f-pick-hint{display:none !important}.f-panel{padding:20px 18px !important;margin-top:16px !important}
+.f-photo{aspect-ratio:1 !important;border-radius:10px !important}
+.f-body p{font-size:15px !important}
+.f-quote{font-size:19px !important;padding:16px 18px !important}
+.f-cta-row a{flex:1 1 0;height:46px !important;padding:0 14px !important;font-size:12px !important}
+}
+/* iphone safety */
+@media (max-width: 720px){html,body{overflow-x:hidden}img,svg,video{max-width:100%}p,h1,h2,h3,li,summary,blockquote,dd{overflow-wrap:break-word}header nav{gap:10px !important}header nav > a:first-child{font-size:12px !important;flex:none}header nav a[href$="packages"]:not([class*="link"]){font-size:10px !important;letter-spacing:0.06em !important;padding:0 12px !important;height:36px !important;min-height:36px !important;box-sizing:border-box}[style*="repeat(auto-fit, minmax("]{grid-template-columns:minmax(0, 1fr) !important}.c-h2-line{font-size:4.6vw !important}.c-stack{font-size:6.4vw !important}.about-h2{font-size:4.4vw !important}.f-h1{font-size:5.8vw !important}}
+/* stories fit one screen */
+@media (min-width: 721px){#stories .f-wrap{padding:40px 24px 88px !important}#stories .f-wrap > div:first-child{margin-bottom:24px !important}#stories .f-intro{max-width:720px !important}.f-stage{display:block;max-width:820px;margin:0 auto}.f-stage .f-pair{max-width:440px !important;margin:0 auto !important;gap:14px !important}.f-pick-name{font-size:17px !important}.f-stage .f-panel{margin-top:20px !important;padding:24px 32px !important;text-align:center !important}.f-panel [style*="minmax(300px"]{grid-template-columns:minmax(0,1fr) !important;gap:12px !important}.f-panel [style*="flex-direction: column"]{align-items:center !important}.f-panel a{align-self:center !important}.f-panel .f-body p{max-width:680px;margin-left:auto !important;margin-right:auto !important}.f-panel [style*="flex-direction: column; gap: 14px"]{gap:10px !important}.f-panel-name{font-size:30px !important}.f-panel .f-quote{font-size:15px !important;padding:12px 16px !important}.f-panel .f-body p{font-size:14px !important;line-height:1.5 !important}}
+@media (max-width: 720px){#stories .f-wrap{padding:16px 18px 58px !important}#stories .f-wrap > div:first-child{margin-bottom:14px !important}#stories .f-wrap > div:first-child p:first-child{margin-bottom:12px !important}#stories .f-h1{margin-bottom:10px !important}#stories .f-intro{font-size:14px !important;line-height:1.5 !important}#stories .f-intro + p{margin-top:10px !important;font-size:11px !important}.f-stage .f-pair{max-width:244px !important;margin:0 auto !important;gap:10px !important}.f-pick{padding:5px !important;border-radius:12px !important}.f-pick-name{font-size:12px !important}.f-pick > span:last-child{padding:6px 2px 0 !important}.f-pick > span:last-child span span:last-child{font-size:9px !important}.f-panel{margin-top:12px !important;padding:16px !important}.f-panel [style*="minmax(300px"]{gap:8px !important}.f-panel [style*="flex-direction: column; gap: 14px"]{gap:8px !important}.f-panel p{font-size:13.5px !important;line-height:1.45 !important}.f-panel-name{font-size:22px !important}.f-panel .f-quote{font-size:14px !important;padding:10px 12px !important;margin-top:2px !important}}
+/* phone stories centred + wrapped */
+@media (min-width: 721px){.f-pick > span:last-child{flex-direction:column !important;align-items:center !important;justify-content:flex-start !important;gap:10px !important;padding:12px 4px 4px !important}.f-pick > span:last-child > span:first-child{align-items:center !important;text-align:center !important}.f-pick-hint{display:inline-flex !important;align-items:center;justify-content:center;box-sizing:border-box;min-width:118px;height:28px;padding:0 12px !important;line-height:1}}
+/* phone story fits one screen */
+@media (max-width: 720px){#stories .f-h1{font-size:4.8vw !important;letter-spacing:-0.04em !important;white-space:nowrap !important;max-width:100%}.f-panel .f-panel-name{font-size:19px !important;letter-spacing:-0.02em !important;white-space:nowrap !important}.f-stage .f-pair{max-width:244px !important}.f-stage .f-pick{padding:6px !important}.f-pick .f-pick-name{font-size:10.5px !important;letter-spacing:0 !important;white-space:nowrap;display:block;max-width:100%}.f-pick > span:last-child,.f-pick > span:last-child > span:first-child{min-width:0;width:100%}.f-panel-name{overflow-wrap:normal !important;word-break:keep-all}#stories .f-intro{display:none !important}#stories .f-intro + p{margin-top:4px !important}.f-stage .f-pair{max-width:244px !important}.f-panel{padding:14px 14px 10px !important}.f-panel [style*="minmax(300px"]{gap:10px !important}.f-panel [style*="flex-direction: column; gap: 14px"]{gap:6px !important}.f-panel-name{font-size:20px !important}.f-panel > sc-if > div > div:first-child > p:last-of-type{font-size:13px !important}.f-panel .f-quote{font-size:12px !important;line-height:1.25 !important;padding:8px 10px !important;border-radius:12px !important}.f-panel .f-body{max-height:180px;overflow-y:auto;-webkit-overflow-scrolling:touch;padding:2px 4px 18px;-webkit-mask-image:linear-gradient(to bottom,#000 80%,transparent);mask-image:linear-gradient(to bottom,#000 80%,transparent)}.f-panel .f-body p{font-size:13px !important;line-height:1.45 !important}}
+@media (max-width: 720px){#stories .f-wrap > div:first-child p{white-space:normal !important;overflow-wrap:break-word}.f-pick > span:last-child{justify-content:center !important;text-align:center !important}.f-pick > span:last-child > span:first-child{align-items:center !important;text-align:center !important}.f-panel{text-align:center !important}.f-panel *{text-align:center !important;white-space:normal !important;overflow-wrap:break-word;word-break:normal;min-width:0}.f-panel [style*="flex-direction: column"]{align-items:center !important}.f-panel a{align-self:center !important}.f-panel .f-quote{width:100%;box-sizing:border-box}.f-panel p,.f-panel h2,.f-panel blockquote{max-width:100%}}
+/* why we started story fits one screen */
+.f-story{max-height:330px;overflow-y:auto;-webkit-overflow-scrolling:touch;padding:4px 12px 28px;-webkit-mask-image:linear-gradient(to bottom,#000 82%,transparent);mask-image:linear-gradient(to bottom,#000 82%,transparent);scrollbar-width:thin}
+#why .f-wrap{padding-top:48px !important;padding-bottom:92px !important}
+@media (max-width: 720px){.f-story{gap:12px !important}#why .f-wrap{padding:22px 18px 62px !important}#why .f-h2{margin-bottom:12px !important}#why .f-intro{font-size:14px !important;line-height:1.5 !important;margin-bottom:10px !important}.f-story{max-height:min(420px, calc(var(--screen,100svh) - 380px));gap:10px !important;padding:2px 4px 24px}.f-story p{font-size:13.5px !important;line-height:1.55 !important}}
+/* about us dropdown */
+.nav-drop{position:relative;display:inline-flex;align-items:center}
+.nav-drop > button{all:unset;cursor:pointer;display:inline-flex;align-items:center;gap:6px;font:inherit;letter-spacing:inherit;text-transform:inherit;padding:8px 0}
+.nav-drop > button svg{transition:transform .2s}
+.nav-drop-menu{position:absolute;top:100%;left:50%;transform:translate(-50%,6px);min-width:210px;background:#FFFFFF;border:2px solid #0A0A0A;border-radius:14px;padding:6px;display:flex;flex-direction:column;opacity:0;visibility:hidden;transition:opacity .15s,transform .15s;z-index:20}
+.nav-drop-menu a{display:block;text-decoration:none;padding:10px 14px;border-radius:9px;white-space:nowrap;text-align:left}
+.nav-drop-menu a:hover{background:#F2F2F2;opacity:1}
+.nav-drop:hover .nav-drop-menu,.nav-drop:focus-within .nav-drop-menu{opacity:1;visibility:visible;transform:translate(-50%,0)}
+.nav-drop:hover > button svg,.nav-drop:focus-within > button svg{transform:rotate(180deg)}
+@media (max-width: 720px){.nav-drop{display:none !important}}
+
+/* home link on phone */
+.nav-home{display:inline-flex}
+@media (max-width: 720px){.nav-home{font-size:10px;letter-spacing:0.08em}header nav > div{gap:12px !important}header nav > a:first-child{font-size:11px !important}}
+/* pure white */
+:root{color-scheme:light}
+html{background:#FFFFFF}
+
+/* match the homepage: black header, single-line logo, iPhone menu */
+header .f-nav-link,header .nav-drop > button{color:#FFFFFF}
+header .f-mnav{display:none;position:relative}
+header .f-mnav summary{list-style:none;cursor:pointer;height:40px;padding:0 14px;box-sizing:border-box;border:2px solid #FFFFFF;border-radius:999px;display:inline-flex;align-items:center;gap:8px;font-size:11px;font-weight:800;letter-spacing:0.1em;text-transform:uppercase;color:#FFFFFF}
+header .f-mnav summary::-webkit-details-marker{display:none}
+header .f-mnav-menu{position:absolute;right:0;top:calc(100% + 8px);min-width:220px;background:#FFFFFF;color:#0A0A0A;border:2px solid #0A0A0A;border-radius:14px;padding:6px;display:flex;flex-direction:column;z-index:30;text-align:left}
+header .f-mnav-menu p{margin:8px 14px 2px;font-size:10px;font-weight:800;letter-spacing:0.18em;text-transform:uppercase;color:#555555}
+header .f-mnav-menu a{display:flex;align-items:center;min-height:44px;padding:0 14px;border-radius:9px;text-decoration:none;color:#0A0A0A;font-size:12px;font-weight:800;letter-spacing:0.08em;text-transform:uppercase}
+header .f-mnav-menu a:hover{background:#F2F2F2;opacity:1}
+@media (max-width:720px){header .f-mnav{display:block}header .f-nav-link,header .nav-drop{display:none !important}header .f-nav{padding:10px 16px !important}header .f-logo{font-size:13px !important}}
+footer a{color:inherit}
+
+/* phone menu: one even list */
+header nav .f-mnav-menu a,header nav .f-mnav-menu a[href$="packages"]{display:flex !important;align-items:center !important;justify-content:flex-start !important;height:auto !important;min-height:46px !important;padding:0 16px !important;font-size:12px !important;font-weight:800 !important;letter-spacing:0.08em !important;line-height:1.2 !important;background:transparent;border:0 !important;color:#0A0A0A !important;text-transform:uppercase}
+header nav .f-mnav-menu a + a,header nav .f-mnav-menu a + a[href$="packages"]{border-top:1px solid #EDEDED !important}
+header nav .f-mnav-menu{min-width:250px !important}header nav .f-mnav-menu a{white-space:nowrap}
+header nav .f-mnav-menu{padding:6px !important}
+
+/* two journeys illustration */
+@media (max-width:720px){.f-journey .fj-lab{font-size:22px !important;letter-spacing:.05em !important}.f-journey .fj-sub{font-size:20px !important}.f-journey{margin-bottom:24px !important}}
+#learn .f-h2{margin-bottom:28px !important}
+
+/* homepage button lands on the stories */
+#founder-stories{scroll-margin-top:110px}
+@media (max-width:720px){#founder-stories{scroll-margin-top:72px}}
+
+/* the two photo cards never overlap */
+.f-pair{gap:20px !important}
+.f-pair > .f-pick{box-sizing:border-box !important;width:100% !important;min-width:0 !important;margin:0 !important}
+@media (max-width:720px){.f-pair{gap:12px !important}}
+
+/* bio as points, lines between (like the homepage classes) */
+.f-facts{max-width:560px;margin:0 auto !important;text-align:center}
+.f-facts li{padding:10px 4px;border-bottom:1px solid #2E2E2E;text-wrap:balance}
+.f-facts li:first-child{border-top:1px solid #2E2E2E}
+@media (max-width:720px){.f-facts li{padding:9px 2px;font-size:14px}}
+
+.f-facts li:only-child{border:0 !important;padding:0 4px;color:#E5E5E5;font-weight:600}
+
+/* why we started: 2 paragraphs per slide with progress */
+.f-slider{max-height:none !important;overflow:visible !important;-webkit-mask-image:none !important;mask-image:none !important;padding:0 !important;display:block !important}
+.f-wsr{position:absolute;opacity:0;width:1px;height:1px;pointer-events:none}
+.f-slide{display:none;flex-direction:column;gap:22px;animation:fwIn .35s ease}
+@keyframes fwIn{from{opacity:0;transform:translateX(14px)}to{opacity:1;transform:none}}
+.f-slide-text{display:flex;flex-direction:column;gap:16px;min-height:190px;justify-content:center}
+#why-1:checked ~ .f-slides > .f-slide:nth-child(1){display:flex}
+#why-2:checked ~ .f-slides > .f-slide:nth-child(2){display:flex}
+#why-3:checked ~ .f-slides > .f-slide:nth-child(3){display:flex}
+#why-4:checked ~ .f-slides > .f-slide:nth-child(4){display:flex}
+#why-5:checked ~ .f-slides > .f-slide:nth-child(5){display:flex}
+.f-wfoot{display:flex;align-items:center;justify-content:center;gap:16px}
+.f-wnav{flex:none;width:44px;height:44px;border-radius:999px;border:2px solid #0A0A0A;display:inline-flex;align-items:center;justify-content:center;cursor:pointer;color:#0A0A0A;background:#FFFFFF;transition:background .15s,color .15s}
+.f-wnav:hover{background:#0A0A0A;color:#FFFFFF}
+.f-wnav-off{opacity:.2;cursor:default;pointer-events:none}
+.f-wprog{flex:0 1 260px;display:flex;flex-direction:column;align-items:center;gap:8px}
+.f-wbar{width:100%;height:4px;border-radius:999px;background:#E6E6E6;overflow:hidden}
+.f-wbar > span{display:block;height:100%;background:#8B1A1A;border-radius:999px;transition:width .3s}
+.f-wcount{font-size:11px;font-weight:800;letter-spacing:.16em;text-transform:uppercase;color:#666666}
+@media (max-width: 720px){.f-slide-text{min-height:230px;gap:12px}.f-slide{gap:16px}.f-wnav{width:40px;height:40px}.f-wprog{flex-basis:200px}}
+
+/* ===== static version: both stories shown ===== */
+.f-radio{position:absolute;opacity:0;width:1px;height:1px;pointer-events:none}
+#who-samantha:checked ~ #founder-panel #sakshi,#who-sakshi:checked ~ #founder-panel #samantha{display:none}
+.f-pick{opacity:.7;transition:opacity .2s,border-color .2s}
+.f-pick:hover{opacity:1}
+#who-samantha:checked ~ .f-pair label[for="who-samantha"],#who-sakshi:checked ~ .f-pair label[for="who-sakshi"]{opacity:1;border-color:#8B1A1A !important}
+.f-more{display:inline-flex !important;align-items:center;justify-content:center;font-size:11px;font-weight:800;letter-spacing:0.14em;text-transform:uppercase;white-space:nowrap;padding:5px 12px;border-radius:999px;border:1px solid #555555;color:#C7C7C7}
+#who-samantha:checked ~ .f-pair label[for="who-samantha"] .f-more,#who-sakshi:checked ~ .f-pair label[for="who-sakshi"] .f-more{background:#8B1A1A;border-color:#8B1A1A;color:#FFFFFF}
+@media (max-width: 720px){.f-more{font-size:9px;padding:3px 8px;letter-spacing:0.08em}.f-pick > span:last-child{flex-direction:column !important;align-items:center !important;justify-content:flex-start !important;gap:6px !important;padding:8px 2px 2px !important}.f-pick > span:last-child > span:first-child{align-items:center !important;text-align:center !important}}
+.f-panel .f-body{max-height:none !important;overflow:visible !important;-webkit-mask-image:none !important;mask-image:none !important}
+.f-story{max-height:none !important;overflow:visible !important;-webkit-mask-image:none !important;mask-image:none !important}
+.f-sec{min-height:0 !important}
+</style>
+</head>
+<body>
+<div style="font-family: 'Archivo', system-ui, sans-serif; color: #0A0A0A; background: #FFFFFF; font-size: 17px; line-height: 1.6">
+
+<!-- NAV -->
+<header style="position: sticky; top: 0; z-index: 10; background: #0A0A0A; color: #FFFFFF; border-bottom: 1px solid #2A2A2A">
+<nav class="f-nav" style="max-width: 1240px; margin: 0 auto; padding: 14px 24px; display: flex; align-items: center; justify-content: space-between; gap: 16px">
+<a href="/" class="f-logo" aria-label="The Rebrand Club home" style="text-decoration: none; display: flex; flex-direction: column; font-stretch: 125%; font-weight: 900; font-size: 17px; line-height: 0.62; letter-spacing: -0.01em; white-space: nowrap; color: #FFFFFF; padding: 6px 0"><span style="-webkit-text-stroke: 0.14em #0A0A0A; paint-order: stroke fill">THE REBRAND. CLUB</span></a>
+<div style="display: flex; align-items: center; gap: 28px; font-size: 12px; font-weight: 700; letter-spacing: 0.1em; text-transform: uppercase">
+<a href="/#founders" class="f-nav-link" style="text-decoration: none">About us</a>
+<a href="/#classes" class="f-nav-link" style="text-decoration: none">Classes</a>
+<a href="/#packages" class="f-nav-link" style="text-decoration: none">Packages</a>
+<a href="/#faq" class="f-nav-link" style="text-decoration: none">FAQ</a>
+<details class="f-mnav"><summary aria-label="Open menu">Menu <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"></path></svg></summary><div class="f-mnav-menu"><a href="/">Home</a><a href="/#founders">Who we are</a><a href="/meet-the-founders/">Meet the founders</a><a href="/#classes">Current masterclasses</a><a href="/#packages">Pick your rebrand</a><a href="/#faq">FAQ</a></div></details>
+</div>
+</nav>
+</header>
+
+<!-- FOUNDERS: tap a photo -->
+<section id="stories" class="f-sec" style="background: #0A0A0A; color: #FFFFFF">
+<div class="f-wrap" style="max-width: 1040px; margin: 0 auto; padding: 56px 24px 96px">
+<div style="text-align: center; max-width: 1040px; margin: 0 auto 32px">
+<p style="margin: 0 0 20px; display: inline-block; background: #8B1A1A; color: #FFFFFF; padding: 6px 12px; font-size: 13px; font-weight: 800; letter-spacing: 0.24em; text-transform: uppercase">Meet the founders</p>
+<h1 class="f-h1" style="margin: 0 0 20px; color: #FFFFFF; font-stretch: 125%; font-weight: 900; font-size: clamp(22px, 4.2vw, 60px); line-height: 0.95; letter-spacing: -0.03em; text-transform: uppercase; white-space: nowrap">Samantha &amp; Sakshi.</h1>
+
+<p style="margin: 18px 0 0; font-size: 13px; font-weight: 800; letter-spacing: 0.16em; text-transform: uppercase; color: #A3A3A3">Tap a photo to read further&nbsp;</p>
+</div>
+<div class="f-stage" id="founder-stories">
+<input type="radio" name="trc-who" id="who-samantha" class="f-radio" checked>
+<input type="radio" name="trc-who" id="who-sakshi" class="f-radio">
+<div class="f-pair" style="display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 20px; max-width: 620px; margin: 0 auto">
+<label class="f-pick" for="who-samantha" style="display: block; width: 100%; padding: 10px; border-radius: 22px; background: #111111; font-family: inherit; text-align: left; color: inherit; border: 3px solid #2E2E2E; cursor: pointer"><span class="f-photo" style="display: flex; aspect-ratio: 1; background: #1F1F1F; border-radius: 14px; align-items: center; justify-content: center; font-size: 13px; color: #A3A3A3; overflow: hidden"><img src="/assets/samantha.jpg" alt="Samantha" style="width: 100%; height: 100%; object-fit: cover; object-position: center 18%; display: block"></span><span style="display: flex; justify-content: space-between; align-items: flex-end; gap: 10px; padding: 14px 4px 2px"><span style="display: flex; flex-direction: column; gap: 4px; text-align: left"><span class="f-pick-name" style="font-stretch: 125%; font-weight: 900; font-size: 24px; line-height: 1; text-transform: uppercase; color: #FFFFFF">Samantha</span><span style="font-size: 12px; font-weight: 700; letter-spacing: 0.16em; text-transform: uppercase; color: #A3A3A3">Sydney</span></span><span class="f-more">Find out more</span></span></label>
+<label class="f-pick" for="who-sakshi" style="display: block; width: 100%; padding: 10px; border-radius: 22px; background: #111111; font-family: inherit; text-align: left; color: inherit; border: 3px solid #2E2E2E; cursor: pointer"><span class="f-photo" style="display: flex; aspect-ratio: 1; background: #1F1F1F; border-radius: 14px; align-items: center; justify-content: center; font-size: 13px; color: #A3A3A3; overflow: hidden"><img src="/assets/sakshi.jpg" alt="Sakshi" style="width: 100%; height: 100%; object-fit: cover; object-position: center 18%; display: block"></span><span style="display: flex; justify-content: space-between; align-items: flex-end; gap: 10px; padding: 14px 4px 2px"><span style="display: flex; flex-direction: column; gap: 4px; text-align: left"><span class="f-pick-name" style="font-stretch: 125%; font-weight: 900; font-size: 24px; line-height: 1; text-transform: uppercase; color: #FFFFFF">Sakshi</span><span style="font-size: 12px; font-weight: 700; letter-spacing: 0.16em; text-transform: uppercase; color: #A3A3A3">Dubai</span></span><span class="f-more">Find out more</span></span></label>
+</div>
+<div id="founder-panel" class="f-panel" role="region" aria-live="polite" style="margin-top: 24px; padding: 28px 32px; border: 2px solid #2E2E2E; border-radius: 20px; background: #111111; text-align: left">
+<div class="f-founder" id="samantha">
+<div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 28px 48px; align-items: start">
+<div style="display: flex; flex-direction: column; gap: 14px">
+<p style="margin: 0; font-size: 12px; font-weight: 800; letter-spacing: 0.2em; text-transform: uppercase; color: #A3A3A3">Co-founder · Sydney</p>
+<h2 class="f-h2 f-panel-name" style="margin: 0; color: #FFFFFF; font-stretch: 125%; font-weight: 900; font-size: clamp(26px, 2.8vw, 40px); line-height: 0.95; letter-spacing: -0.02em; text-transform: uppercase">Samantha</h2>
+<p style="margin: 0; font-size: 17px; font-weight: 600; line-height: 1.5; color: #FFFFFF">Corporate (Finance), gym girl and traveller. Direct, curious and fiercely independent.</p>
+<blockquote class="f-quote" style="margin: 6px 0 0; padding: 18px 20px; border: 2px solid #FFFFFF; border-radius: 16px; font-stretch: 125%; font-weight: 900; font-size: 17px; line-height: 1.2; text-transform: uppercase; color: #FFFFFF">“A rebrand isn’t about becoming a different person. It’s about understanding who you are, figuring out what you want and actually doing something about it.”</blockquote>
+</div>
+<div class="f-body" style="display: flex; flex-direction: column; gap: 14px">
+<p style="margin: 0; font-size: 15px; line-height: 1.6; color: #BDBDBD">I’m someone who’s always looking for something new to learn, experience or challenge myself with.</p>
+<p style="margin: 0; font-size: 15px; line-height: 1.6; color: #BDBDBD">Over the past few years, I’ve worked hard to build a career I’m proud of, made time to travel, taken on the challenge of creating my own home and built a life that feels authentically mine. I’m fiercely independent, naturally curious and a big believer in taking responsibility for the life you want.</p>
+<p style="margin: 0; font-size: 15px; line-height: 1.6; color: #BDBDBD">I’m direct, logical and tend to take on the big-sister role in a lot of my friendships. I’ll speak my mind, tell you when I think you’re selling yourself short and back you when you decide to do something about it. I value honesty, resilience and having people around me who aren’t afraid to challenge me.</p>
+<p style="margin: 0; font-size: 15px; line-height: 1.6; color: #BDBDBD">Sakshi and I started The Rebrand Club because we’ve experienced firsthand how much the right friendship can change your life. Since meeting, we’ve pushed each other to grow personally, professionally, mentally, physically and more recently, spiritually as well. We wanted to create a community where other women could find that same level of support, accountability and connection.</p>
+<a href="https://www.instagram.com/sammyconn/" target="_blank" rel="noopener" style="align-self: flex-start; font-size: 13px; font-weight: 800; letter-spacing: 0.06em; text-transform: uppercase; color: #FFFFFF">@sammyconn on Instagram</a>
+</div>
+</div>
+</div>
+<div class="f-founder" id="sakshi">
+<div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 28px 48px; align-items: start">
+<div style="display: flex; flex-direction: column; gap: 14px">
+<p style="margin: 0; font-size: 12px; font-weight: 800; letter-spacing: 0.2em; text-transform: uppercase; color: #A3A3A3">Co-founder · Dubai</p>
+<h2 class="f-h2 f-panel-name" style="margin: 0; color: #FFFFFF; font-stretch: 125%; font-weight: 900; font-size: clamp(26px, 2.8vw, 40px); line-height: 0.95; letter-spacing: -0.02em; text-transform: uppercase">Sakshi</h2>
+<p style="margin: 0; font-size: 17px; font-weight: 600; line-height: 1.5; color: #FFFFFF">Corporate (Gov. &amp; Tech) turned founder. Brand building, creation and serial leap-taker.</p>
+<blockquote class="f-quote" style="margin: 6px 0 0; padding: 18px 20px; border: 2px solid #FFFFFF; border-radius: 16px; font-stretch: 125%; font-weight: 900; font-size: 17px; line-height: 1.2; text-transform: uppercase; color: #FFFFFF">“A rebrand is about getting comfortable with change, unlearning what no longer serves you and discovering what genuinely makes you happy.”</blockquote>
+</div>
+<div class="f-body" style="display: flex; flex-direction: column; gap: 14px">
+<p style="margin: 0; font-size: 15px; line-height: 1.6; color: #BDBDBD">I built my career in Sydney, then quit my 9 to 5 and moved to Dubai to work with founders in the personal brand space and explore life beyond. Naturally curious, I love thinking outside the box and having meaningful conversations with people from different backgrounds. Growing up with dyslexia and ADHD, I didn’t quite fit in, only to realise those parts of me are some of my biggest strengths.</p>
+<p style="margin: 0; font-size: 15px; line-height: 1.6; color: #BDBDBD">In my early 20s, I was often prioritising what others wanted, sometimes at the expense of what I wanted myself. Despite ticking many of the boxes, from building a career and completing my double degree to buying my first home, I questioned whether I was living the life I actually wanted. That pushed me to take risks, explore modelling and beauty UGC, travel, move countries and do things differently. I’m a big believer that life doesn’t have to follow one timeline and you can be ambitious while still enjoying the little things along the way.</p>
+<p style="margin: 0; font-size: 15px; line-height: 1.6; color: #BDBDBD">Sam and I created The Rebrand Club from two different perspectives and experiences, but with a shared belief that women should have the space to explore, evolve and figure things out without feeling like they need to fit a particular mould. We wanted to bring women together to form genuine friendships, feel comfortable showing up as themselves and learn from one another. I wanted this space to be peer support, but for real life. A place to share experiences, exchange perspectives and connect with women navigating their own journeys, reminding you that you don’t have to figure everything out on your own.</p>
+<p style="margin: 0; font-size: 15px; line-height: 1.6; color: #BDBDBD">It’s recognising that you can appreciate who you’ve been while still being excited about who you’re becoming.</p>
+<a href="https://www.instagram.com/xsakshi/" target="_blank" rel="noopener" style="align-self: flex-start; font-size: 13px; font-weight: 800; letter-spacing: 0.06em; text-transform: uppercase; color: #FFFFFF">@xsakshi on Instagram</a>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+<a href="#why" class="f-arrow" aria-label="Scroll to next section"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 5v14M6 13l6 6 6-6"></path></svg></a>
+</section>
+
+<!-- WHY WE STARTED -->
+<section id="why" class="f-sec">
+<div class="f-wrap" style="max-width: 820px; margin: 0 auto; padding: 72px 24px 104px; text-align: center">
+<p style="margin: 0 0 16px; font-size: 12px; font-weight: 700; letter-spacing: 0.24em; text-transform: uppercase; color: #444444">Why we started</p>
+<h2 class="f-h2" style="margin: 0 0 24px; font-stretch: 125%; font-weight: 900; font-size: clamp(28px, 3.6vw, 52px); line-height: 1.05; letter-spacing: -0.02em; text-transform: uppercase">The room <br><span style="background: rgb(139, 26, 26); color: #FFFFFF; padding: 0px 0.12em; box-decoration-break: clone; -webkit-box-decoration-break: clone">we needed.</span></h2>
+
+<svg class="f-journey" viewBox="0 58 760 276" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Two women on different journeys, one in Sydney and one in Dubai, whose paths meet in 2022 and become one friendship" style="display:block;width:100%;max-width:720px;height:auto;margin:0 auto 32px"><path d="M112 266 C 170 300, 220 200, 270 246 S 312 270, 326 266" fill="none" stroke="#0A0A0A" stroke-width="3" stroke-dasharray="2 9" stroke-linecap="round"></path><path d="M648 266 C 590 300, 540 200, 490 246 S 448 270, 434 266" fill="none" stroke="#8B1A1A" stroke-width="3" stroke-dasharray="2 9" stroke-linecap="round"></path><path d="M67.0 142.0 q0 -22.0 17.0 -22.0 q17.0 0 17.0 22.0 l4.0 40.0 q-21.0 8.0 -42.0 0 z" fill="#0A0A0A"></path><circle cx="84" cy="144.0" r="15.0" fill="#FFFFFF" stroke="#0A0A0A" stroke-width="3.2"></circle><path d="M74.0 164.0 q10.0 6.0 20.0 0 l14.0 58.0 q-24.0 8.0 -48.0 0 z" fill="#0A0A0A"></path><path d="M76.0 222.0 v38.0 M92.0 222.0 v38.0" stroke="#0A0A0A" stroke-width="4.0" stroke-linecap="round"></path><circle cx="686.0" cy="125.0" r="9.0" fill="#8B1A1A"></circle><circle cx="676" cy="144.0" r="15.0" fill="#FFFFFF" stroke="#8B1A1A" stroke-width="3.2"></circle><path d="M661.0 142.0 q2.0 -16.0 15.0 -16.0 q13.0 0 15.0 16.0 q-12.0 -7.0 -30.0 0 z" fill="#8B1A1A"></path><path d="M666.0 164.0 q10.0 6.0 20.0 0 l14.0 58.0 q-24.0 8.0 -48.0 0 z" fill="#8B1A1A"></path><path d="M668.0 222.0 v38.0 M684.0 222.0 v38.0" stroke="#8B1A1A" stroke-width="4.0" stroke-linecap="round"></path><path d="M335.0 142.0 q0 -22.0 17.0 -22.0 q17.0 0 17.0 22.0 l4.0 40.0 q-21.0 8.0 -42.0 0 z" fill="#0A0A0A"></path><circle cx="352" cy="144.0" r="15.0" fill="#FFFFFF" stroke="#0A0A0A" stroke-width="3.2"></circle><path d="M342.0 164.0 q10.0 6.0 20.0 0 l14.0 58.0 q-24.0 8.0 -48.0 0 z" fill="#0A0A0A"></path><path d="M344.0 222.0 v38.0 M360.0 222.0 v38.0" stroke="#0A0A0A" stroke-width="4.0" stroke-linecap="round"></path><circle cx="418.0" cy="125.0" r="9.0" fill="#8B1A1A"></circle><circle cx="408" cy="144.0" r="15.0" fill="#FFFFFF" stroke="#8B1A1A" stroke-width="3.2"></circle><path d="M393.0 142.0 q2.0 -16.0 15.0 -16.0 q13.0 0 15.0 16.0 q-12.0 -7.0 -30.0 0 z" fill="#8B1A1A"></path><path d="M398.0 164.0 q10.0 6.0 20.0 0 l14.0 58.0 q-24.0 8.0 -48.0 0 z" fill="#8B1A1A"></path><path d="M400.0 222.0 v38.0 M416.0 222.0 v38.0" stroke="#8B1A1A" stroke-width="4.0" stroke-linecap="round"></path><path d="M366 190 Q373.0 214 380 200" stroke="#0A0A0A" stroke-width="3.8" fill="none" stroke-linecap="round"></path><path d="M394 190 Q387.0 214 380 200" stroke="#8B1A1A" stroke-width="3.8" fill="none" stroke-linecap="round"></path><g aria-hidden="true"><path d="M316 96 Q332 74 350 80" fill="none" stroke="#8B1A1A" stroke-width="2.2" stroke-dasharray="1.5 6" stroke-linecap="round"></path><g transform="translate(386 79) scale(-1.05 1.05)"><path d="M0 -2 L10 -2 L18 -13 L22.5 -13 L17.5 -2 L26 -2 L30 -7.5 L33 -7.5 L31 0 L33 7.5 L30 7.5 L26 2 L17.5 2 L22.5 13 L18 13 L10 2 L0 2 Q-3.5 0 0 -2 Z" fill="#8B1A1A"></path></g><g transform="translate(402 67)"><path d="M9 6 V2.5 Q9 0 11.5 0 H18.5 Q21 0 21 2.5 V6" fill="none" stroke="#0A0A0A" stroke-width="2.6"></path><rect x="0" y="6" width="30" height="20" rx="3.5" fill="#0A0A0A"></rect><rect x="0" y="13" width="30" height="2.2" fill="#FFFFFF"></rect><rect x="12.5" y="11" width="5" height="6" rx="1.2" fill="#8B1A1A"></rect></g></g><path d="M330 268 H430" stroke="#0A0A0A" stroke-width="2" stroke-linecap="round" opacity=".25"></path><text x="84" y="298" text-anchor="middle" class="fj-sub" style="font-family:inherit;font-size:15px;font-weight:600;letter-spacing:.04em" fill="#555555">Sam</text><text x="676" y="298" text-anchor="middle" class="fj-sub" style="font-family:inherit;font-size:15px;font-weight:600;letter-spacing:.04em" fill="#555555">Sakshi</text><text x="380" y="298" text-anchor="middle" class="fj-lab" style="font-family:inherit;font-size:17px;font-weight:800;letter-spacing:.18em" fill="#0A0A0A">2022 &amp; COUNTING</text></svg>
+<div class="f-story f-slider" style="margin: 0 auto; max-width: 640px; text-align: center">
+<input type="radio" name="trc-why" id="why-1" class="f-wsr" checked="">
+<input type="radio" name="trc-why" id="why-2" class="f-wsr">
+<input type="radio" name="trc-why" id="why-3" class="f-wsr">
+<input type="radio" name="trc-why" id="why-4" class="f-wsr">
+<input type="radio" name="trc-why" id="why-5" class="f-wsr">
+<div class="f-slides">
+<div class="f-slide"><div class="f-slide-text"><p style="margin: 0; font-size: 16px; line-height: 1.65; color: #444444">The Rebrand Club started with two friends, two different journeys and a shared experience of starting over.</p><p style="margin: 0; font-size: 16px; line-height: 1.65; color: #444444">We met during a time when we were both navigating significant endings in our lives. Both of us were questioning what came next, rethinking old versions of ourselves and choosing to approach life differently. What started as a connection over doing things differently grew into a friendship built on honest conversations, shared ideas and a mutual desire to keep evolving.</p></div><div class="f-wfoot"><span class="f-wnav f-wnav-off" aria-hidden="true"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 6l-6 6 6 6"></path></svg></span><div class="f-wprog"><div class="f-wbar"><span style="width:20%"></span></div><span class="f-wcount">1 / 5 · 4 more to go</span></div><label for="why-2" class="f-wnav" aria-label="Next"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 6l6 6-6 6"></path></svg></label></div></div>
+<div class="f-slide"><div class="f-slide-text"><p style="margin: 0; font-size: 16px; line-height: 1.65; color: #444444">Over the years, we became each other’s sounding boards. We challenged perspectives, exchanged lessons, encouraged each other through uncomfortable moments and celebrated the progress along the way. Whether it was careers, relationships, confidence, identity or figuring out what we really wanted, we were constantly learning from each other.</p><p style="margin: 0; font-size: 16px; line-height: 1.65; color: #444444">Looking back, we realised just how much our experiences had shaped our confidence, our identities and the way we showed up in the world. We had both spent years figuring out who we were, what we wanted and becoming more comfortable taking up space. It got us thinking: <strong style="color: #0A0A0A">what if other women had that too?</strong></p></div><div class="f-wfoot"><label for="why-1" class="f-wnav" aria-label="Previous"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 6l-6 6 6 6"></path></svg></label><div class="f-wprog"><div class="f-wbar"><span style="width:40%"></span></div><span class="f-wcount">2 / 5 · 3 more to go</span></div><label for="why-3" class="f-wnav" aria-label="Next"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 6l6 6-6 6"></path></svg></label></div></div>
+<div class="f-slide"><div class="f-slide-text"><p style="margin: 0; font-size: 16px; line-height: 1.65; color: #444444">A space where you could be honest about where you are, excited about where you’re going, ask the questions, share the lessons, challenge yourself and surround yourself with women who genuinely want to see you succeed.</p><p style="margin: 0; font-size: 16px; line-height: 1.65; color: #444444">The idea first took shape during our annual trip to Amsterdam in 2025. Somewhere between exploring Europe and our usual conversations about life, we started asking ourselves: what if we turned everything we were already sharing into something other women could be part of?</p></div><div class="f-wfoot"><label for="why-2" class="f-wnav" aria-label="Previous"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 6l-6 6 6 6"></path></svg></label><div class="f-wprog"><div class="f-wbar"><span style="width:60%"></span></div><span class="f-wcount">3 / 5 · 2 more to go</span></div><label for="why-4" class="f-wnav" aria-label="Next"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 6l6 6-6 6"></path></svg></label></div></div>
+<div class="f-slide"><div class="f-slide-text"><p style="margin: 0; font-size: 16px; line-height: 1.65; color: #444444">At the time, Sam was in Sydney and Sakshi was building a new life in Dubai. We were navigating different chapters, with plenty of personal growth, life changes and lessons still ahead of us. It took time to bring the idea to life, but eventually we realised we were ready to put ourselves out there, share what we’d learned and create the kind of community we wished existed.</p><p style="margin: 0; font-size: 16px; line-height: 1.65; color: #444444">We wanted to build something that went beyond inspiration. A space where women could access practical tools, develop new skills, build confidence, explore opportunities and put what they learn into practice in their own lives.</p></div><div class="f-wfoot"><label for="why-3" class="f-wnav" aria-label="Previous"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 6l-6 6 6 6"></path></svg></label><div class="f-wprog"><div class="f-wbar"><span style="width:80%"></span></div><span class="f-wcount">4 / 5 · 1 more to go</span></div><label for="why-5" class="f-wnav" aria-label="Next"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 6l6 6-6 6"></path></svg></label></div></div>
+<div class="f-slide"><div class="f-slide-text"><p style="margin: 0; font-size: 16px; line-height: 1.65; color: #444444">Not a space that tells you who to be, but one that gives you the support, resources and community to figure that out for yourself… that’s how The Rebrand Club came to life.</p><p style="margin: 0; font-size: 16px; line-height: 1.65; color: #444444"><strong style="color: #0A0A0A">You don’t have to have it all figured out. You just have to be willing to start.</strong></p></div><div class="f-wfoot"><label for="why-4" class="f-wnav" aria-label="Previous"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 6l-6 6 6 6"></path></svg></label><div class="f-wprog"><div class="f-wbar"><span style="width:100%"></span></div><span class="f-wcount">5 / 5 · The end</span></div><span class="f-wnav f-wnav-off" aria-hidden="true"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 6l6 6-6 6"></path></svg></span></div></div>
+</div></div>
+</div>
+<a href="#learn" class="f-arrow" aria-label="Scroll to next section"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 5v14M6 13l6 6 6-6"></path></svg></a>
+</section>
+
+<!-- CTA -->
+<section id="learn" class="f-sec" style="background: #0A0A0A; color: #FFFFFF">
+<div class="f-wrap" style="max-width: 900px; margin: 0 auto; padding: 72px 24px 88px; text-align: center">
+<h2 class="f-h2" style="margin: 0 0 16px; font-stretch: 125%; font-weight: 900; font-size: clamp(28px, 3.6vw, 52px); line-height: 1.05; letter-spacing: -0.02em; text-transform: uppercase">Learn with <span style="background: #8B1A1A; color: #FFFFFF; padding: 0 0.12em">us.</span></h2>
+<div class="f-cta-row" style="display: flex; flex-wrap: wrap; justify-content: center; gap: 12px">
+<a href="/#packages" style="text-decoration: none; height: 50px; padding: 0 28px; box-sizing: border-box; border-radius: 999px; display: inline-flex; align-items: center; justify-content: center; gap: 10px; background: #8B1A1A; color: #FFFFFF; font-weight: 800; font-size: 13px; letter-spacing: 0.1em; text-transform: uppercase; white-space: nowrap">See packages
+<svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"></path></svg></a>
+<a href="/#classes" style="text-decoration: none; height: 50px; padding: 0 28px; box-sizing: border-box; border-radius: 999px; display: inline-flex; align-items: center; justify-content: center; border: 2px solid currentColor; font-weight: 800; font-size: 13px; letter-spacing: 0.1em; text-transform: uppercase; white-space: nowrap">The classes</a>
+</div>
+</div>
+</section>
+
+<!-- FOOTER -->
+<footer style="background: #0A0A0A; color: #8A8A8A; border-top: 1px solid #2A2A2A">
+<div style="max-width: 1240px; margin: 0 auto; padding: 36px 24px; display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 20px; font-size: 13px">
+<div style="display: flex; flex-direction: column; font-stretch: 125%; font-weight: 900; font-size: 13px; line-height: 0.62; white-space: nowrap; color: #FFFFFF; padding: 4px 0"><span style="-webkit-text-stroke: 0.14em #0A0A0A; paint-order: stroke fill">THE REBRAND. CLUB</span></div>
+<div style="display: flex; flex-wrap: wrap; gap: 20px">
+<a href="mailto:hello@therebrandclub.com">hello@therebrandclub.com</a>
+<a href="https://instagram.com/therebrand.club">@therebrand.club</a>
+<span>© 2026 The Rebrand Club</span>
+</div>
+</div>
+</footer>
+
+</div>
+</body>
+</html>
