@@ -150,12 +150,21 @@ header nav .f-mnav-menu{padding:6px !important}
 #founder-panel .f-wbar{background:#2E2E2E}
 #founder-panel .f-wcount{color:#A3A3A3}
 @media (min-width: 721px){
-#stories .f-stage{display:grid !important;grid-template-columns:300px minmax(0,1fr);gap:24px;align-items:center;max-width:1060px !important;margin:0 auto}
-#stories .f-pair{display:grid !important;grid-template-columns:1fr 1fr !important;gap:12px !important;max-width:none !important;margin:0 !important}
-#stories #founder-panel{margin-top:0 !important;padding:24px 28px !important}
-#stories .f-quote{font-size:14px !important}
+#stories .f-stage{display:block !important;max-width:820px !important;margin:0 auto}
+#stories .f-pair{display:grid !important;grid-template-columns:1fr 1fr !important;gap:12px !important;max-width:520px !important;margin:0 auto !important}
+#stories .f-pick{display:flex !important;align-items:center !important;gap:14px !important;padding:8px !important;border-radius:18px !important;text-align:left}
+#stories .f-photo{width:84px !important;height:84px !important;flex:none !important;aspect-ratio:auto !important;border-radius:12px !important}
+#stories .f-pick > span:last-child{padding:0 !important;align-items:flex-start !important;text-align:left !important;gap:6px !important;flex-direction:column !important}
+#stories .f-pick > span:last-child > span:first-child{align-items:flex-start !important}
+#stories #founder-panel{margin-top:16px !important;padding:22px 32px !important}
+#stories .f-quote{font-size:14px !important;padding:10px 16px !important}
+#stories .f-wrap{padding:26px 24px 74px !important}
+#stories .f-wrap > div:first-child{margin-bottom:16px !important}
+.f-spage-text{min-height:110px}
+#stories .f-panel-name{font-size:30px !important}
 }
-@media (max-width: 720px){#stories .f-pair{display:grid !important;grid-template-columns:1fr 1fr !important;gap:8px !important;max-width:354px !important}#stories .f-pick{min-width:0 !important;overflow:hidden}#stories .f-pick .f-pick-name{font-size:12px !important;letter-spacing:0 !important}#stories .f-pick{display:flex !important;align-items:center !important;gap:8px !important;padding:6px !important;border-radius:14px !important}#stories .f-photo{width:46px !important;height:46px !important;flex:none !important;border-radius:10px !important;aspect-ratio:auto !important}#stories .f-pick > span:last-child{padding:0 !important;align-items:flex-start !important;text-align:left !important;gap:3px !important}#stories .f-pick > span:last-child > span:first-child{align-items:flex-start !important}#stories .f-more{font-size:8px !important;padding:2px 6px !important}.f-spage-text{min-height:150px;gap:8px}.f-spage-text p{font-size:13.5px !important;line-height:1.5 !important}#stories .f-pick-name{font-size:13px !important}#stories .f-quote{font-size:11px !important;padding:8px 10px !important;margin-top:8px !important}#founder-panel{margin-top:12px !important;padding:14px 14px !important}.f-spage{gap:10px}.f-slink{margin-top:6px}.f-snav{width:34px !important;height:34px !important}}
+@media (min-width:721px) and (max-height:960px){#stories .f-wrap{zoom:.96}}
+@media (max-width: 720px){#stories .f-pair{display:grid !important;grid-template-columns:1fr 1fr !important;gap:8px !important;max-width:354px !important}#stories .f-pick{min-width:0 !important;overflow:hidden}#stories .f-pick .f-pick-name{font-size:12px !important;letter-spacing:0 !important}#stories .f-pick{display:flex !important;align-items:center !important;gap:8px !important;padding:6px !important;border-radius:14px !important}#stories .f-photo{width:46px !important;height:46px !important;flex:none !important;border-radius:10px !important;aspect-ratio:auto !important}#stories .f-pick > span:last-child{padding:0 !important;align-items:flex-start !important;text-align:left !important;gap:3px !important}#stories .f-pick > span:last-child > span:first-child{align-items:flex-start !important}#stories .f-more{font-size:8px !important;padding:2px 6px !important}.f-spage-text{min-height:96px;gap:8px}#founder-panel .f-founder > div > div:first-child > p:first-child{display:none !important}#stories .f-panel-name{font-size:20px !important}#stories .f-wrap{padding-bottom:62px !important}.f-spage-text p{font-size:13.5px !important;line-height:1.5 !important}#stories .f-pick-name{font-size:13px !important}#stories .f-quote{font-size:11px !important;padding:8px 10px !important;margin-top:8px !important}#founder-panel{margin-top:12px !important;padding:14px 14px !important}.f-spage{gap:10px}.f-slink{margin-top:6px}.f-snav{width:34px !important;height:34px !important}}
 @media (min-width:721px) and (max-height:880px){#stories .f-wrap,#why .f-wrap{zoom:.92}}
 @media (min-width:721px) and (max-height:800px){#stories .f-wrap,#why .f-wrap{zoom:.84}}
 @media (min-width:721px) and (max-height:740px){#stories .f-wrap,#why .f-wrap{zoom:.77}}
